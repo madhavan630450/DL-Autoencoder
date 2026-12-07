@@ -103,8 +103,8 @@ summary(model, input_size=(1, 28, 28))
 # Train the autoencoder
 def train(model, loader, criterion, optimizer, epochs=5):
     model.train()
-    print("Name: Neeli darshini")
-    print("Register Number:2122245230200)
+    print("Name: MARIMUTHU MATHAVAN ")
+    print("Register Number:212224230153 )
 
     for epoch in range(epochs):
         running_loss = 0.0
