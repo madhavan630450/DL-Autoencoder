@@ -96,8 +96,8 @@ criterion = nn.MSELoss()
 optimizer = optim.Adam(model.parameters(), lr=1e-3)
 
 # Print model summary
-print("Name: Neeli darshini")
-print("Register Number:2122245230200")
+print("Name: MARIMUTHU MATHAVAN ")
+print("Register Number: 212224230153 ")
 summary(model, input_size=(1, 28, 28))
 
 # Train the autoencoder
@@ -140,8 +140,8 @@ def visualize_denoising(model, loader, num_images=10):
     noisy_images = noisy_images.cpu().numpy()
     outputs = outputs.cpu().numpy()
 
-    print("Name:Naveenkumar M")
-    print("Register Number:212224230183")
+    print("Name: MARIMUTHU MATHAVAN ")
+    print("Register Number: 212224230153 ")
     plt.figure(figsize=(18, 6))
     for i in range(num_images):
         # Original
